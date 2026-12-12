@@ -6,10 +6,10 @@ let
 
   src = fetchurl {
     url = "https://curseforge.overwolf.com/downloads/curseforge-latest-linux.AppImage";
-    hash = "sha256-OSG5vHmY654luaHC+0gKb0Bdjxnn012z+rGqX5MX40w=";
+    hash = "sha256-fJfLdnQcVyYA0YpyNTnK0NDJV2aMVlPQkqKn6mBb/k4=";
   };
 
-  appimageContents = appimageTools.extractType1 {
+  appimageContents = appimageTools.extract {
     inherit pname version src;
   };
 
