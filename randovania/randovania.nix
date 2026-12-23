@@ -20,6 +20,7 @@ pkgs.stdenv.mkDerivation rec {
     libdrm
     wayland
     libxcrypt-legacy
+    libgcrypt
     SDL2
     lttng-ust
     xkeyboard-config
