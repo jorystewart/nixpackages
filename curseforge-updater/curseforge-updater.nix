@@ -2,11 +2,11 @@
 
 let
   pname = "curseforge_updater";
-  version = "1.328.0.43478";
+  version = "1.341.0.45244";
 
   src = fetchurl {
     url = "https://curseforge.overwolf.com/downloads/curseforge-latest-linux.AppImage";
-    hash = "sha256-fJfLdnQcVyYA0YpyNTnK0NDJV2aMVlPQkqKn6mBb/k4=";
+    hash = "sha256-iYfGsOB3AY+8DWA88r1py60K2Z/dv8dI1QUY49JfGkI=";
   };
 
   appimageContents = appimageTools.extract {

@@ -29,7 +29,7 @@
 }:
 
 let
-  version = "2.5.0";
+  version = "2.6.0";
   debFileName = "pcpanel_${version}_amd64.deb";
   releaseTag = "v${version}";
 in
@@ -39,7 +39,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://github.com/nvdweem/PCPanel/releases/download/${releaseTag}/${debFileName}";
-    sha256 = "sha256-8jWzoY6bzZAfZ4NcGKUr3L8S5Oxq3vlWe1jBdVQvjyw=";
+    sha256 = "sha256-HtfSNMONBhNMOkafhWqe8VegaXRq1jvfbmI5NjzmjUI=";
   };
 
   nativeBuildInputs = [

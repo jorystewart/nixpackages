@@ -2,11 +2,11 @@
 
 pkgs.stdenv.mkDerivation rec {
   pname = "randovania";
-  version = "11.1.1";
+  version = "12.1.0";
 
   src = pkgs.fetchurl {
     url = "https://github.com/randovania/randovania/releases/download/v${version}/randovania-${version}-linux.tar.gz";
-    hash = "sha256-m6/JRubGBspSnAjFqEqF78MeXUuT3br2nYPtncYP+B8="; 
+    hash = "sha256-fZIFMBOqx2qBGspddSJw7BHIpow665AFPKttxYHxj9s="; 
   };
 
   nativeBuildInputs = [ pkgs.makeWrapper pkgs.copyDesktopItems pkgs.autoPatchelfHook ];
